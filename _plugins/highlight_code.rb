@@ -14,16 +14,16 @@ Jekyll::Hooks.register [:documents, :pages], :post_render do |doc|
 
     # Case 1: Rouge tokenized the markers (== as <span class="o">==</span>)
     html.gsub!(%r{
-      <span[^>]*class="[^"]*\bo\b[^"]*"[^>]*>\s*==\s*</span>   # opening !!
+      <span[^>]*class="[^"]*\bo\b[^"]*"[^>]*>\s*==\s*</span>   # opening ==
       (.+?)                                                   # lazy match inner text
-      <span[^>]*class="[^"]*\bo\b[^"]*"[^>]*>\s*==\s*</span> # closing !!
+      <span[^>]*class="[^"]*\bo\b[^"]*"[^>]*>\s*==\s*</span> # closing ==
     }mx) do
       inner = Regexp.last_match(1)
       %Q{<span class="code-highlight">#{inner}</span>}
     end
 
     # Case 2: Plain ==text== (no Rouge spans)
-    html.gsub!(/!!(.+?)!!/) do
+    html.gsub!(/==(.+?)==/) do
       inner = Regexp.last_match(1)
       %Q{<span class="code-highlight">#{inner}</span>}
     end
