@@ -9,36 +9,36 @@
 
 /* append your custom style below */
 
-/* Custom Light & Dark color palette overrides */
+/* Custom Light & Dark color palette overrides (supports Chirpy 7.6+ data-bs-theme and 7.2 data-mode) */
+:root[data-bs-theme='light'],
+:root[data-mode='light'] {
+  --main-bg: #fcfdff;
+  --sidebar-bg: #ebf4ff;
+  --sidebar-hover-bg: #cdddf7;
+  --sidebar-active-color: #3481e5;
+  --sidebar-btn-color: #5f96df;
+}
+
+:root[data-bs-theme='dark'],
+:root[data-mode='dark'] {
+  --sidebar-bg: #232931;
+  --sidebar-hover-bg: #323944;
+}
+
 @media (prefers-color-scheme: light) {
-  html:not([data-mode]),
-  html[data-mode='light'] {
+  :root:not([data-bs-theme]):not([data-mode]) {
     --main-bg: #fcfdff;
     --sidebar-bg: #ebf4ff;
     --sidebar-hover-bg: #cdddf7;
     --sidebar-active-color: #3481e5;
     --sidebar-btn-color: #5f96df;
-  }
-
-  html[data-mode='dark'] {
-    --sidebar-bg: #232931;
-    --sidebar-hover-bg: #323944;
   }
 }
 
 @media (prefers-color-scheme: dark) {
-  html:not([data-mode]),
-  html[data-mode='dark'] {
+  :root:not([data-bs-theme]):not([data-mode]) {
     --sidebar-bg: #232931;
     --sidebar-hover-bg: #323944;
-  }
-
-  html[data-mode='light'] {
-    --main-bg: #fcfdff;
-    --sidebar-bg: #ebf4ff;
-    --sidebar-hover-bg: #cdddf7;
-    --sidebar-active-color: #3481e5;
-    --sidebar-btn-color: #5f96df;
   }
 }
 
