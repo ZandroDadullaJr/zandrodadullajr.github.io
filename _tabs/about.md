@@ -36,7 +36,7 @@ To support my continuous learning and professional growth, I’ve earned several
 | Platform | Link                                                                                          |
 | -------- | --------------------------------------------------------------------------------------------- |
 | LinkedIn | [linkedin.com/in/zandrodadulla](https://www.linkedin.com/in/zandrodadulla/){:target="_blank"} |
-| GitHub   | [github.com/ZandroDadullaJr](https://github.com/ZandroDadullaJr ){:target="_blank"}           |
+| GitHub   | [github.com/ConspiracyOfOne](https://github.com/ConspiracyOfOne){:target="_blank"}           |
 | Email    | zandro@techwithz.com                                                                          |
 
 
