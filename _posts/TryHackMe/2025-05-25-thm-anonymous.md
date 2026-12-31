@@ -1,17 +1,18 @@
 ---
-title: "TryHackMe - Anonymous Walkthrough"
+title: "TryHackMe Anonymous Writeup"
+description: Walkthrough of TryHackMe Anonymous covering SMB and anonymous FTP enumeration, writable script abuse for initial access, and SUID env PrivEsc.
 date: 2025-05-25 00:00:00 +0800
 last_modified_at: 2025-05-25 00:00:00 +0800
 categories: [Writeups, TryHackMe]
 tags: [TryHackMe,Medium,CTF,SMB,FTP,Penetration Testing,Privilege Escalation,GTFOBins,Linux]
 image:
-  path: https://tryhackme-images.s3.amazonaws.com/room-icons/876a5185c429c9703e625cb48c39637b.png
+  path: /assets/img/thm-anonymous/thm-anonymous-banner.webp
   alt: Anonymous room logo
 ---
 
 Room: [Anonymous](https://tryhackme.com/r/room/anonymous)<br>
 Author: [Nameless0ne](https://tryhackme.com/r/p/Nameless0ne)<br>
-Difficulty: <span style="color: #ef9c03"> **Medium** </span>
+Difficulty: <span class="twz-diff twz-diff--medium">Medium</span><br>
 
 ## Enumeration
 
@@ -175,4 +176,4 @@ Now let’s get the root flag.
 
 Thanks for reading my waklthrough, I hope you enjoyed it! 😊
 
-![ThankYouThanksGIF.gif](/assets/img/thm-anonymous/ThankYouThanksGIF.gif)
+![ThankYouThanksGIF.webp](/assets/img/thm-anonymous/ThankYouThanksGIF.webp)

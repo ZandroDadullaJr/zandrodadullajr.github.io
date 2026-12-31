@@ -1,18 +1,19 @@
 ---
-title: "TryHackMe - Investigating Windows Walkthrough"
+title: "TryHackMe Investigating Windows Writeup"
+description: Walkthrough of TryHackMe Investigating Windows covering Blue Team DFIR with Event Viewer, Task Scheduler persistence hunting, and PowerShell.
 date: 2025-09-09 00:00:00 +0800
 last_modified_at: 2025-09-09 00:00:00 +0800
 categories: [Writeups, TryHackMe]
 tags: [TryHackMe,Blue Team,Easy,CTF,DFIR,Windows]
 pin: false
 image:
-  path: /assets/img/thm-investigating-windows/immo-wegmann-OIUpXdhfJ1w-unsplash.jpg
+  path: /assets/img/thm-investigating-windows/immo-wegmann-OIUpXdhfJ1w-unsplash.webp
   alt: Photo by Immo Wegmann on Unsplash
       
 ---
 Room: [Investigating Windows](https://tryhackme.com/room/investigatingwindows)<br>
 Author: [tryhackme](https://tryhackme.com/p/tryhackme), [umairalizafar](https://tryhackme.com/p/umairalizafar), [Aashir.Masood](https://tryhackme.com/p/Aashir.Masood)<br>
-Difficulty: <span style="color: #03b303"> **Easy** </span>
+Difficulty: <span class="twz-diff twz-diff--easy">Easy</span><br>
 
 The **Investigating Windows** room on TryHackMe is designed to teach essential blue team skills in analyzing and investigating a Windows system after suspicious activity. As defenders, it’s critical to understand where to look for evidence, how to interpret Windows artifacts, and how to uncover potential persistence mechanisms left behind by an attacker.  
 

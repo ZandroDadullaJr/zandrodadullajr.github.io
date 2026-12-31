@@ -1,18 +1,18 @@
 ---
-title: "Arasaka - Hack Smarter Writeup"
-description: A walkthrough of the Hack Smarter Challenge Lab - Arasaka. It covers Host and Active Directory enumeration, DACL abuse, Kerberoasting, Password cracking, and AD CS enumeration and exploitation.
+title: "Hack Smarter Arasaka Writeup"
+description: Walkthrough of Hack Smarter Arasaka covering AD enumeration, GenericWrite Shadow Credentials, Kerberoasting, and AD CS ESC1 exploitation.
 date: 2026-04-27 00:00:00 +0800
 last_modified_at: 2026-04-27 00:00:00 +0800
 categories: [Writeups, HackSmarter]
-tags: [HackSmarter,Easy,Windows,Active Directory,DACL,GenericAll,GenericWrite,Hashcat,ADCS,LDAPDomainDump,BloodHound,NXC,Certipy,Hashcat,Kerberoast,Shadow Credentials,ESC1]
+tags: [HackSmarter,Easy,Windows,Active Directory,DACL,GenericAll,GenericWrite,Hashcat,ADCS,LDAPDomainDump,BloodHound,NXC,Certipy,Kerberoasting,Shadow Credentials,ESC1]
 image:
-  path: /assets/writeups/hsm/arasaka/hsm-arasaka-banner.png
+  path: /assets/writeups/hsm/arasaka/hsm-arasaka-banner.webp
   alt: Background Photo taken from Cyberpunk Wiki
 ---
 
 Lab Link: [https://www.hacksmarter.org/courses/f618f837-3060-40a3-81cf-31beeaadf37a](https://www.hacksmarter.org/courses/f618f837-3060-40a3-81cf-31beeaadf37a)<br>
 Author: [Henry Lever](https://www.linkedin.com/in/henry-lever-1a0b0822a)<br>
-Difficulty: <span style="color: #03b303"> **Easy** </span><br>
+Difficulty: <span class="twz-diff twz-diff--easy">Easy</span><br>
 
 
 ## Objective and Scope
@@ -41,7 +41,7 @@ We start by enumerating the running services on the target machine. We can see o
 This tells us that this is a **Domain Controller** (**DC**) running **Active Directory Directory Services** (**AD DS**) and **Active Directory Certificate Services** (**AD CS**) since these ports and services typically runs on a DC server. This is also hinted in the Objective and Scope section.
 
 ```bash
-sudo nmap --min-rate 3000 -sVC -O -Pn 10.1.206.188 -v
+sudo nmap --min-rate 3000 -sVC -O -Pn 10.1.162.242 -v
 ```
 Breakdown of the command:
 - `sudo nmap`: Run Nmap.
@@ -49,7 +49,7 @@ Breakdown of the command:
 - `-sVC`: Tells Nmap to run Version Scan (`-sV`) and Default Scripts (`-sC`).
 - `-O`: Tells Nmap to identify the Operating System of the target host.
 - `-Pn`: Skips host discovery (ping) and assumes that the target is online.
-- `10.1.42.12`: This is the target host.
+- `10.1.162.242`: This is the target host.
 - `-v`: Verbose mode.
 
 ```bash
@@ -654,5 +654,3 @@ _Root Flag_
 - [TargetedKerberoast - GitHub](https://github.com/ShutdownRepo/targetedKerberoast/tree/main)
 - [DACL misconfiguration and exposure to Shadow Credentials - i-TRACING](https://i-tracing.com/blog/dacl-shadow-credentials/#what-are-shadow-credentials)
 - [ESC1 Attack Explained - Semperis](https://www.semperis.com/blog/esc1-attack-explained/)
-
-<link rel="stylesheet" href="{{ '/assets/css/highlight_code.css' | relative_url }}">

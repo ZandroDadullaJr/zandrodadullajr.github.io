@@ -1,19 +1,19 @@
 ---
 title: "Hack The Box Nibbles Writeup"
-description: A walkthrough of the Hack The Box Nibbles machine. It covers host and web enumeration, vulnerability assessment, manual and automated exploitation using Metasploit, and Privilege Escalation via Sudo.
+description: Walkthrough of Hack The Box Nibbles covering web enumeration, Nibbleblog file-upload RCE (CVE-2015-6967), and Linux sudo privilege escalation.
 date: 2026-03-16 00:00:00 +0800
 last_modified_at: 2026-03-16 00:00:00 +0800
 categories: [Writeups, HackTheBox]
-tags: [HackTheBox,HTB,CVE,File Upload,CMS,Metasploit,Fuzzing,HTTP,Sudo]
+tags: [HackTheBox,Easy,CVE,File Upload,CMS,Metasploit,Fuzzing,HTTP,Sudo]
 pin: false
 image:
-  path: /assets/writeups/htb/htb-nibbles/htb-nibbles-banner.png
+  path: /assets/writeups/htb/htb-nibbles/htb-nibbles-banner.webp
   alt: Background photo by Matt Artz on Unsplash
 ---
 
 Machine: [Nibbles](https://app.hackthebox.com/machines/Nibbles)<br>
 Author: [mrb3n8132](https://app.hackthebox.com/users/2984)<br>
-Difficulty: <span style="color: #03b303"> **Easy** </span><br>
+Difficulty: <span class="twz-diff twz-diff--easy">Easy</span><br>
 
 
 Nibbles is an Easy rated machine where you would need to perform web enumeration to uncover hidden directories and usernames. The machine hosts a vulnerable Content Management System (CMS) where you can exploit manually or through Metasploit. Achieving privilege escalation is fairly easy by exploiting NOPASSWD.

@@ -9,14 +9,14 @@ theme: jekyll-theme-chirpy
 lang: en
 
 # Change to your timezone › https://kevinnovak.github.io/Time-Zone-Picker
-timezone:
+timezone: Asia/Manila
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
 title: Tech With Z # the main title
 
-tagline: # it will display as the subtitle
+tagline: "Offensive Security · Writeups & Playbooks" # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   A blog site for any IT and Cybersecurity related topics.
@@ -28,8 +28,7 @@ url: "https://techwithz.com"
 github:
   username: ConspiracyOfOne # change to your GitHub username
 
-twitter:
-  username: # change to your Twitter username
+twitter: null
 
 social:
   # Change to your full name.
@@ -39,10 +38,8 @@ social:
   links:
     # The first element serves as the copyright owner's link
     - https://techwithz.com/about/
-    # - https://twitter.com/username # change to your Twitter homepage
-    # https://github.com/username # change to your GitHub homepage
-    # Uncomment below to add more social links
-    # - https://www.facebook.com/username
+    - https://github.com/ConspiracyOfOne
+    - https://www.linkedin.com/in/zandrodadulla/
     
 
 # Site Verification Settings
@@ -103,7 +100,7 @@ avatar: /assets/img/techwithz/favicon-gradient-light-nobg.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: # string, local or CORS resources
+social_preview_image: /assets/img/techwithz/og-default.png # string, local or CORS resources
 
 # boolean type, the global switch for TOC in posts.
 toc: true

@@ -1,0 +1,16 @@
+---
+layout: page
+title: "404: Page not found"
+permalink: /404.html
+---
+
+{% include lang.html %}
+
+<p class="twz-lead">{{ site.data.locales[lang].not_found.statement }}</p>
+
+<div class="twz-connect-row">
+  <a class="twz-connect-pill" href="{{ '/' | relative_url }}">Latest Writeups</a>
+  <a class="twz-connect-pill" href="{{ '/playbooks/' | relative_url }}">Playbooks</a>
+  <a class="twz-connect-pill" href="{{ '/archives/' | relative_url }}">Archives</a>
+  <a class="twz-connect-pill" href="{{ '/about/' | relative_url }}">About</a>
+</div>

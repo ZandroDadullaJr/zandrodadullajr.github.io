@@ -1,0 +1,21 @@
+<!-- Tech With Z official Chirpy metadata hook (zero _includes/head.html fork) -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9fafc">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0f14">
+{% if page.url == '/404.html' %}
+<meta name="robots" content="noindex">
+{% endif %}
+<script>
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    var el = document.activeElement;
+    if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.isContentEditable)) return;
+    var input = document.getElementById('search-input');
+    if (!input) return;
+    e.preventDefault();
+    var trigger = document.getElementById('search-trigger');
+    if (trigger && window.getComputedStyle(trigger).display !== 'none') {
+      trigger.click();
+    }
+    input.focus();
+  });
+</script>

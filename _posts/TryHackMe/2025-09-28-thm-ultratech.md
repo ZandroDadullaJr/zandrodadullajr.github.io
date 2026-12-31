@@ -1,19 +1,19 @@
 ---
-title: "TryHackMe - UltraTech Write-up"
-description: UltraTech is a medium-difficulty grey-box penetration testing room on TryHackMe, inspired by real-world vulnerabilities and misconfigurations.
+title: "TryHackMe UltraTech Writeup"
+description: Walkthrough of TryHackMe UltraTech covering directory fuzzing, Node API command injection for initial access, and Docker group Linux PrivEsc.
 date: 2025-09-28 00:00:00 +0800
 # last_modified_at: 2025-09-28 00:00:00 +0800
 categories: [Writeups, TryHackMe]
-tags: [TryHackMe,CTF,UltraTech,Penetration Testing,Web App Pentesting,Command Injection,Directory Enumeration,Docker,Privilege Escalation,GTFOBins,Linux,Ffuf]
+tags: [TryHackMe,Medium,CTF,Penetration Testing,Web App Pentesting,Command Injection,Directory Fuzzing,Docker,Privilege Escalation,GTFOBins,Linux,Ffuf]
 pin: false
 image:
-  path: assets/writeups/thm/thm-ultratech/ultratech-banner.png
+  path: /assets/writeups/thm/thm-ultratech/ultratech-banner.webp
   alt: Background photo by Lorenzo Herrera on Unsplash
 ---
 
 Room: [UltraTech](https://tryhackme.com/room/ultratech1)<br>
 Author: [lp1](https://tryhackme.com/p/lp1)<br>
-Difficulty: <span style="color: #ef9c03"> **Medium** </span>
+Difficulty: <span class="twz-diff twz-diff--medium">Medium</span><br>
 
 ## Introduction
 In the UltraTech room, you're hired by UltraTech to assess the security of their infrastructure. You’re given just the server’s IP and the company’s name, no source code, no full credentials. From there, your mission is to perform reconnaissance, discover and exploit vulnerabilities in web services, access restricted data, and ultimately achieve root. Along the way, you’ll practice enumeration (identifying open ports and web endpoints), attacking a REST API (including command-injection vector), cracking hashes, and abusing Docker misconfigurations to escalate privileges.
@@ -208,7 +208,7 @@ After gaining root permission, we then need to find the `id_rsa` key to complete
 
 ![image.png](/assets/writeups/thm/thm-ultratech/rsa-key.png)
 
-#### Task 4: Question 1 Flag
+### Task 4: Question 1 Flag
 <details> 
   <summary><b>What are the first 9 characters of the root user's private SSH key?</b></summary>
    MIIEogIBA

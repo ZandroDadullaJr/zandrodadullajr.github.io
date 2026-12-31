@@ -1,18 +1,18 @@
 ---
-title: "TryHackMe - Neighbour Walkthrough"
-#description: TryHackMe: Neighbour writeup.
+title: "TryHackMe Neighbour Writeup"
+description: Walkthrough of TryHackMe Neighbour demonstrating web authentication inspection and Insecure Direct Object Reference (IDOR) URL manipulation.
 date: 2025-05-25 00:00:00 +0800
 last_modified_at: 2025-05-25 00:00:00 +0800
 categories: [Writeups, TryHackMe]
 tags: [TryHackMe,IDOR,Easy,CTF,Web App Pentesting]
 image:
-  path: https://tryhackme-images.s3.amazonaws.com/room-icons/5e9c5d0148cf664325c8a075-1737130517336
+  path: /assets/img/thm-neighbour/thm-neighbour-banner.webp
   alt: Neighbour room logo
 ---
 
 Room: [Neighbour](https://tryhackme.com/room/neighbour)<br>
 Author: [cmnatic](https://tryhackme.com/p/cmnatic)<br>
-Difficulty: <span style="color: #03b303"> **Easy** </span>
+Difficulty: <span class="twz-diff twz-diff--easy">Easy</span><br>
 
 In this challenge we will be exploiting **IDOR** or the **Insecure Direct Object Reference** vulnerability. IDOR allows the attacker to bypass authorization mechanisms to access information/resources directly by manipulating the value of a parameter used to point to that resource/object.
 

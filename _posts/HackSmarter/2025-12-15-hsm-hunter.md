@@ -1,18 +1,18 @@
 ---
-title: "Hack Smarter - Hunter Writeup"
-description: A walkthrough of the Hack Smarter Challenge Lab - Hunter. It mainly covers user enumeration in the target's external login portal.
+title: "Hack Smarter Hunter Writeup"
+description: Walkthrough of Hack Smarter Hunter covering external login and password-reset username enumeration with Caido plus a full pentest report.
 date: 2025-12-15 06:00:00 +0800
 categories: [Writeups, HackSmarter]
-tags: [HackSmarter, Username Enumeration,  Web App Pentesting, Caido, Easy]
+tags: [HackSmarter, Username Enumeration, Web App Pentesting, Caido, Easy, Pentest Report]
 pin: false
 image:
-  path: /assets/writeups/hsm/hsm-hunter/hsm-hunter-banner.png
+  path: /assets/writeups/hsm/hsm-hunter/hsm-hunter-banner.webp
   alt: Background photo by Henry Chen on Unsplash
 ---
 
 Lab Link: [https://www.hacksmarter.org/courses/19723a54-6e4b-410e-b9e3-371f702e0f5c](https://www.hacksmarter.org/courses/19723a54-6e4b-410e-b9e3-371f702e0f5c)<br>
 Author: [Tyler Ramsbey](https://youtube.com/@TylerRamsbey)<br>
-Difficulty: <span style="color: #03b303"> **Easy** </span><br>
+Difficulty: <span class="twz-diff twz-diff--easy">Easy</span><br>
 
 ## Objective / Scope
 You are an operator for the **Hack Smarter Red Team**, currently conducting a black-box assessment on a client's external login portal. As part of the initial reconnaissance phase, our OSINT analysts have compiled a list of potential usernames.
@@ -140,14 +140,16 @@ What likely happened was that the server performed additional processes in the b
 ## Web Application Penetration Test Report
 
 I've created a Web Application Penetration Test report for this lab, making it as realistic as possible using the current knowledge I have in creating a penetration test report. I used the template from TCM Security in creating this report. You can find the template [here](https://github.com/hmaverickadams/TCM-Security-Sample-Pentest-Report).
-<br>
 
+<div class="twz-report-card">
+  <p class="twz-report-summary">Full black-box Web Application Penetration Test report documenting timing-based username enumeration on the password-reset flow, impact analysis, and remediation steps. On mobile browsers, use the buttons below to open or download the PDF.</p>
+  <div class="twz-report-actions">
+    <a class="twz-btn twz-btn--primary" href="/assets/writeups/hsm/hsm-hunter/Hunter%20-%20Web%20Application%20Penetration%20Test%20Report.pdf" target="_blank" rel="noopener noreferrer">Open Full PDF <span aria-hidden="true">&nearr;</span></a>
+    <a class="twz-btn twz-btn--secondary" href="/assets/writeups/hsm/hsm-hunter/Hunter%20-%20Web%20Application%20Penetration%20Test%20Report.pdf" download>Download PDF (681 KB)</a>
+  </div>
+</div>
 
-> If for some reason the PDF report is not rendered, please download the report [here](/assets/writeups/hsm/hsm-hunter/Hunter - Web Application Penetration Test Report.pdf).
-{: .prompt-info }
-
-<embed src="/assets/writeups/hsm/hsm-hunter/Hunter - Web Application Penetration Test Report.pdf" width="100%" height="850" 
- type="application/pdf">
+<embed class="twz-pdf-embed" src="/assets/writeups/hsm/hsm-hunter/Hunter%20-%20Web%20Application%20Penetration%20Test%20Report.pdf" width="100%" height="850" type="application/pdf">
 
 ## Resources / References
 - Burp Suite Web Security Academy. *Authentication Vulnerabilities - Vulnerabilities in password-based login*. [https://portswigger.net/web-security/authentication/password-based](https://portswigger.net/web-security/authentication/password-based)

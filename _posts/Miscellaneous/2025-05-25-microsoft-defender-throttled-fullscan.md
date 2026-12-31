@@ -1,12 +1,12 @@
 ---
-title: "Microsoft Defender Throttled Full Scan Experiment"
-#description: Examples of text, typography, math equations, diagrams, flowcharts, pictures, videos, and more.
+title: "Microsoft Defender: Throttling Full Scan CPU"
+description: Hands-on experiment testing Set-MpPreference flags to throttle Microsoft Defender CPU usage during on-demand full scans on Windows endpoints.
 date: 2025-05-25 00:00:00 +0800
 last_modified_at: 2025-05-25 00:00:00 +0800
 categories: [Miscellaneous]
 tags: [Microsoft,Defender]
 image:
-  path: "/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/blog-image.png"
+  path: "/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/blog-image.webp"
 ---
 ## Introduction
 
@@ -16,24 +16,24 @@ You may be asking, why do we need to throttle our full scans? We may be in a sit
 
 A quick breakdown of the flags that we will use for the `Set-MpPreference` command:
 
-#### -DisableCpuThrottleOnIdleScans
+### -DisableCpuThrottleOnIdleScans
 {: data-toc-skip='' .mt-4 .mb-0 }
 <br>
 As per Microsoft, this flag indicates whether the CPU will be throttled for scheduled scans while the device is idle. This parameter is enabled by default, thus ensuring that the CPU won't be throttled for scheduled scans performed when the device is idle, regardless of what `ScanAvgCPULoadFactor` is set to. For all other scheduled scans, this flag does not have any impact and normal throttling will occur. The default value is `True`.
 
-#### -ScanAvgCPULoadFactor
+### -ScanAvgCPULoadFactor
 {: data-toc-skip='' .mt-4 .mb-0 }
 <br>
 As per Microsoft, this flag specifies the maximum percentage CPU usage for a scan. The acceptable values for this parameter are: integers from 5 through 100, and the value 0, which disables CPU throttling. Windows Defender does not exceed the percentage of CPU usage that you specify. The default value is 50.
 
 This is not a hard limit but rather a guidance for the scanning engine to not exceed this maximum on average. If ScanOnlyIfIdleEnabled (instructing the product to scan only when the computer is not in use) and DisableCpuThrottleOnIdleScans (instructing the product to disable CPU throttling on idle scans) are both enabled, then the value of ScanAvgCPULoadFactor is ignored.
 
-#### -ScanOnlyIfIdleEnabled
+### -ScanOnlyIfIdleEnabled
 {: data-toc-skip='' .mt-4 .mb-0 }
 <br>
 As per Microsoft, this flag Indicates whether to start scheduled scans only when the computer is not in use. If you specify a value of $True or do not specify a value, Windows Defender runs schedules scans when the computer is on, but not in use. The Default value is `None`.
 
-#### -ThrottleForScheduledScanOnly
+### -ThrottleForScheduledScanOnly
 {: data-toc-skip='' .mt-4 .mb-0 }
 <br>
 As per Microsoft, A CPU usage limit can be applied to scheduled scans only, or to scheduled and custom scans. The default value applies a CPU usage limit to scheduled scans only. The acceptable values for this parameter are:
@@ -45,7 +45,7 @@ Now that the flags have been discussed, we can now proceed with the experiment.
 
 ## Full Scan Configurations
 
-#### Normal Full Scan
+### Normal Full Scan
 
 ```powershell
 Start-MpScan -ScanType FullScan
@@ -55,7 +55,7 @@ This will be our control. In this configuration, we are using all the Default va
 
 ![Desktop View](/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/Control.png)
 
-#### Configuration 1
+### Configuration 1
 
 ```powershell
 Set-MpPreference -ScanAvgCPULoadFactor 40
@@ -66,7 +66,7 @@ In this configuration, we have set the `-ScanAvgCPULoadFactor` to 40 to limit th
 
 ![Desktop View](/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/Config-1.png)
 
-#### Configuration 2
+### Configuration 2
 
 ```powershell
 Set-MpPreference -ScanAvgCPULoadFactor 40
@@ -78,7 +78,7 @@ In this configuration, we have set the `-DisableCpuThrottleOnIdleScans` to False
 
 ![Desktop View](/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/Config-2.png)
 
-#### Configuration 3
+### Configuration 3
 
 ```powershell
 Set-MpPreference -ScanAvgCPULoadFactor 40
@@ -91,7 +91,7 @@ In this configuration, we have set both the `-DisableCpuThrottleOnIdleScans` and
 
 ![Desktop View](/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/Config-3.png)
 
-#### Configuration 4
+### Configuration 4
 
 ```powershell
 Set-MpPreference -ScanAvgCPULoadFactor 40
@@ -105,7 +105,7 @@ In this configuration, we have set the flags `-DisableCpuThrottleOnIdleScans`, `
 
 ![Desktop View](/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/Config-4.png)
 
-#### Configuration 5
+### Configuration 5
 
 ```powershell
 Set-MpPreference -ScanAvgCPULoadFactor 40
@@ -118,7 +118,7 @@ In this configuration, we have set the flag  `-DisableCpuThrottleOnIdleScans` to
 
 ![Desktop View](/assets/img/2025-05-24-microsoft-defender-fullscan-experiment/Config-5.png)
 
-#### Configuration 6
+### Configuration 6
 
 ```powershell
 Set-MpPreference -ScanAvgCPULoadFactor 40
